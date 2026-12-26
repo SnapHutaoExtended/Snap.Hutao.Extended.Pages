@@ -1,0 +1,11 @@
+<!doctype html><html><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Snap.Hutao.Extended</title>
+<script>(function(){
+var available=["zh","tw","en","id","jp","ru"];
+var lang=(navigator.language || "en").toLowerCase();
+var target=lang.startsWith("zh") ? (/-(tw|hk|mo|hant)(-|$)/.test(lang) ? "tw" : "zh") : lang.startsWith("ja") ? "jp" : lang.split("-")[0];
+if(!available.includes(target))target=available.includes("en")?"en":available[0];
+location.replace("/"+target+"/blog/version-1-9-0-breaking-changes.html"+location.search+location.hash);
+})();</script></head><body><main><h1>Snap.Hutao.Extended</h1>
+<nav><a href="/zh/blog/version-1-9-0-breaking-changes.html">简体中文</a> · <a href="/tw/blog/version-1-9-0-breaking-changes.html">繁體中文</a> · <a href="/en/blog/version-1-9-0-breaking-changes.html">English</a> · <a href="/id/blog/version-1-9-0-breaking-changes.html">Indonesia</a> · <a href="/jp/blog/version-1-9-0-breaking-changes.html">日本語</a> · <a href="/ru/blog/version-1-9-0-breaking-changes.html">Русский</a></nav></main></body></html>
